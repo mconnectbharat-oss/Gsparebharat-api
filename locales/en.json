@@ -1,0 +1,16 @@
+{
+  "hero.title": "Find the Right Part. For the Right Vehicle.",
+  "hero.subtitle": "Search by part number, vehicle, model or product",
+  "search.placeholder": "Search by part number, vehicle or keyword",
+  "product.price": "Price",
+  "product.availability": "Availability",
+  "product.addToCart": "Add to Cart",
+  "product.compatibility": "Compatibility",
+  "cart.title": "Your Cart",
+  "checkout.placeOrder": "Place Order",
+  "checkout.shippingAddress": "Shipping Address",
+  "checkout.paymentMethod": "Payment Method",
+  "order.status": "Order Status",
+  "garage.title": "My Garage",
+  "account.title": "Account"
+}

@@ -1,0 +1,16 @@
+{
+  "hero.title": "সঠিক ভাগ, সঠিক যানবাহনের জন্য।",
+  "hero.subtitle": "পার্ট নম্বর, যানবাহন, মডেল বা পণ্য দ্বারা অনুসন্ধান করুন",
+  "search.placeholder": "পার্ট নম্বর, যানবাহন বা কীওয়ার্ড দিয়ে অনুসন্ধান করুন",
+  "product.price": "মূল্য",
+  "product.availability": "উপলব্ধতা",
+  "product.addToCart": "কার্টে যুক্ত করুন",
+  "product.compatibility": "সামঞ্জস্য",
+  "cart.title": "আপনার কার্ট",
+  "checkout.placeOrder": "অর্ডার দিন",
+  "checkout.shippingAddress": "শিপিং ঠিকানা",
+  "checkout.paymentMethod": "পেমেন্ট পদ্ধতি",
+  "order.status": "অর্ডার অবস্থা",
+  "garage.title": "আমার গ্যারাজ",
+  "account.title": "অ্যাকাউন্ট"
+}
